@@ -1,0 +1,29 @@
+<link rel="stylesheet" href="css/styles.css">
+
+<main class="container">
+        <h2>Formulario de Contacto y Registro</h2>
+        <p>Regístrese para recibir las últimas novedades sobre la tecnología 5G.</p>
+        
+        <form action="php/guardar_registro.php" method="POST" class="formulario">
+            <div class="form-grupo">
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+
+            <div class="form-grupo">
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-grupo">
+                <label for="interes">Área de Interés en 5G:</label>
+                <select id="interes" name="interes" required>
+                    <option value="IoT">IoT y Ciudades Inteligentes</option>
+                    <option value="Salud">Salud y Telemedicina</option>
+                    <option value="Industria">Industria 4.0</option>
+                </select>
+            </div>
+
+            <button type="submit" class="boton-enviar">Registrarme</button>
+        </form>
+    </main>
